@@ -38,7 +38,7 @@ function initCountdownRedirect() {
 
         if (timeLeft <= 0) {
             clearInterval(redirectTimer);
-            window.location.href = "index.html";
+            window.location.href = "https://charan-react-portfolio.vercel.app";
         }
     }, 1000);
 }
