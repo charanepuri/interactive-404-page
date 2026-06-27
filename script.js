@@ -38,7 +38,7 @@ function initCountdownRedirect() {
 
         if (timeLeft <= 0) {
             clearInterval(redirectTimer);
-            window.location.href = "/";
+            window.location.href = "index.html";
         }
     }, 1000);
 }

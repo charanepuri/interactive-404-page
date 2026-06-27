@@ -2,6 +2,10 @@
 
 A creative and interactive 404 'Page Not Found' page built with HTML, CSS, and vanilla JavaScript. This project transforms a standard error page into an engaging user experience with a "Lost in Space" theme, complete with multiple animations and interactive features.
 
+## 🌐 Live Demo
+
+You can view the live project here: **[Live Link](https://charanepuri.github.io/interactive-404-page/)**
+
 ## ✨ Features
 
 - **Animated Space Theme**: A dark, space-themed background with a moving starfield created with CSS.
